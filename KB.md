@@ -1,0 +1,1 @@
+SAM means Smart Apps Mesh or Smart Assistent Microservices.
